@@ -1,0 +1,606 @@
+{
+ "source": "finta.win /rs/finta/public/match",
+ "count": 150,
+ "markets": [
+  {
+   "name": "1X2",
+   "family": "resultado"
+  },
+  {
+   "name": "Double Chance",
+   "family": "resultado"
+  },
+  {
+   "name": "Draw no bet",
+   "family": "resultado"
+  },
+  {
+   "name": "Spread",
+   "family": "resultado"
+  },
+  {
+   "name": "Both to score",
+   "family": "gols"
+  },
+  {
+   "name": "Total",
+   "family": "gols"
+  },
+  {
+   "name": "Total for Team1",
+   "family": "gols"
+  },
+  {
+   "name": "Total for Team2",
+   "family": "gols"
+  },
+  {
+   "name": "Spread - Corners",
+   "family": "escanteios"
+  },
+  {
+   "name": "Total - Corners",
+   "family": "escanteios"
+  },
+  {
+   "name": "Total for Team1 - Corners",
+   "family": "escanteios"
+  },
+  {
+   "name": "Total for Team2 - Corners",
+   "family": "escanteios"
+  },
+  {
+   "name": "Anytime Goalscorer",
+   "family": "jogador"
+  },
+  {
+   "name": "Stats: Assists - Player",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Fouls",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Fouls - 1st Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Fouls - Away",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Fouls - Away - 1st Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Fouls - Home",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Fouls - Home - 1st Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Fouls - Player",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Offsides",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Offsides - 1st Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Offsides - Away",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Offsides - Away - 1st Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Offsides - Home",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Offsides - Home - 1st Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Offsides - Player",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Saves - Player",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots (all)",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots (all) - 1st Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots (all) - 2nd Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots (all) - Away",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots (all) - Away - 1st Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots (all) - Away - 2nd Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots (all) - Home",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots (all) - Home - 1st Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots (all) - Home - 2nd Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots - Player",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots on goal - Away",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots on goal - Away - 1st Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots on goal - Away - 2nd Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots on goal - Home",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots on goal - Home - 1st Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots on goal - Home - 2nd Half",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Shots on goal - Player",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Tackles",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Stats: Tackles - Player",
+   "family": "estatisticas"
+  },
+  {
+   "name": "Extra: 1X2 [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: 1X2 [2nd Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: 3Way Total",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Both halves > 1.5 goals",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Both to score [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Both to score [2nd Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Correct Score",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Correct Score [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Correct Score [2nd Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Double Chance - Offsides",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Double Chance [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Double Chance [2nd Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Draw no bet [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Draw no bet [2nd Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Euro Handicap",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Euro Handicap [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Exact Total",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Exact Total [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Exact Total [2nd Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Exact Total for Team1",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Exact Total for Team2",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: First Goal - 3Way",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: First Goalscorer",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: HalfTime/FullTime",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Highest Scoring Half",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Last Goalscorer",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Odd/Even",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Odd/Even - Fouls",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Odd/Even - Shots on goal",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Odd/Even [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Odd/Even [2nd Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Odd/Even for Team1",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Odd/Even for Team2",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Offsides",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Own goal",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Race To X - 3Way",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Shots on goal",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Shots on goal [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Spread - Corners",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Spread - Fouls",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Spread - Fouls [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Spread - Shots on goal",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Spread - Shots on goal [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Spread [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Spread [2nd Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Team1 to win either halves",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Team1 to Win From Behind",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Team1 to Win in Both Halves",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Team1 to win to Nil",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Team2 to win either halves",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Team2 to Win From Behind",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Team2 to Win in Both Halves",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Team2 to win to Nil",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: To Qualify [To Qualify]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Total [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Total [2nd Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Total for Team1",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Total for Team1 [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Total for Team1 [2nd Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Total for Team2",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Total for Team2 [1st Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Total for Team2 [2nd Half]",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Win1 and Total Over",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Win1 and Total Under",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Win2 and Total Over",
+   "family": "bzx"
+  },
+  {
+   "name": "Extra: Win2 and Total Under",
+   "family": "bzx"
+  },
+  {
+   "name": "1st half both to score",
+   "family": "derivado"
+  },
+  {
+   "name": "1st half correct score",
+   "family": "derivado"
+  },
+  {
+   "name": "1st half double chance",
+   "family": "derivado"
+  },
+  {
+   "name": "1st half exact goals",
+   "family": "derivado"
+  },
+  {
+   "name": "1st half goal range",
+   "family": "derivado"
+  },
+  {
+   "name": "1st half handicap",
+   "family": "derivado"
+  },
+  {
+   "name": "1st half odd/even",
+   "family": "derivado"
+  },
+  {
+   "name": "1st half result",
+   "family": "derivado"
+  },
+  {
+   "name": "1st half team goals",
+   "family": "derivado"
+  },
+  {
+   "name": "1st half total",
+   "family": "derivado"
+  },
+  {
+   "name": "2nd half both to score",
+   "family": "derivado"
+  },
+  {
+   "name": "2nd half exact goals",
+   "family": "derivado"
+  },
+  {
+   "name": "2nd half goal range",
+   "family": "derivado"
+  },
+  {
+   "name": "2nd half odd/even",
+   "family": "derivado"
+  },
+  {
+   "name": "2nd half result",
+   "family": "derivado"
+  },
+  {
+   "name": "2nd half team goals",
+   "family": "derivado"
+  },
+  {
+   "name": "2nd half total",
+   "family": "derivado"
+  },
+  {
+   "name": "Combo",
+   "family": "derivado"
+  },
+  {
+   "name": "Correct score",
+   "family": "derivado"
+  },
+  {
+   "name": "Euro handicap",
+   "family": "derivado"
+  },
+  {
+   "name": "Exact goals",
+   "family": "derivado"
+  },
+  {
+   "name": "First goal",
+   "family": "derivado"
+  },
+  {
+   "name": "Goal range",
+   "family": "derivado"
+  },
+  {
+   "name": "Halftime/Fulltime",
+   "family": "derivado"
+  },
+  {
+   "name": "Highest scoring half",
+   "family": "derivado"
+  },
+  {
+   "name": "Odd/even",
+   "family": "derivado"
+  },
+  {
+   "name": "Result & both to score",
+   "family": "derivado"
+  },
+  {
+   "name": "Result & total",
+   "family": "derivado"
+  },
+  {
+   "name": "Score in both halves",
+   "family": "derivado"
+  },
+  {
+   "name": "Team exact goals",
+   "family": "derivado"
+  },
+  {
+   "name": "Team goal range",
+   "family": "derivado"
+  },
+  {
+   "name": "Team odd/even",
+   "family": "derivado"
+  },
+  {
+   "name": "Teams to score",
+   "family": "derivado"
+  },
+  {
+   "name": "Total & both to score",
+   "family": "derivado"
+  },
+  {
+   "name": "Win both halves",
+   "family": "derivado"
+  },
+  {
+   "name": "Win either half",
+   "family": "derivado"
+  }
+ ]
+}

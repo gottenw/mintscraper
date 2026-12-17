@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "play99-scraper"
+version = "0.1.0"
+description = "Scraper de odds de futebol pre-jogo do 99play (99play.me)"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27,<1",
+]
+
+[project.scripts]
+play99-scraper = "play99_scraper.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["play99_scraper*"]
+
+[tool.setuptools.package-data]
+play99_scraper = ["data/*.json"]

@@ -1,0 +1,1310 @@
+{
+ "source": "99play.me /sports-native-api/api/v2/events/{id}",
+ "markets": [
+  {
+   "type_id": 29,
+   "label": "Ambas equipes marcam",
+   "group": "Principal"
+  },
+  {
+   "type_id": 10,
+   "label": "Chance dupla",
+   "group": "Principal"
+  },
+  {
+   "type_id": 11,
+   "label": "Empate devolve aposta",
+   "group": "Principal"
+  },
+  {
+   "type_id": 47,
+   "label": "Intervalo/final do jogo",
+   "group": "Principal"
+  },
+  {
+   "type_id": 5,
+   "label": "Método da vitória",
+   "group": "Principal"
+  },
+  {
+   "type_id": 11273,
+   "label": "Método da vitória",
+   "group": "Principal"
+  },
+  {
+   "type_id": 2,
+   "label": "Para qualificar",
+   "group": "Principal"
+  },
+  {
+   "type_id": 30,
+   "label": "Qual equipe vai marcar",
+   "group": "Principal"
+  },
+  {
+   "type_id": 3,
+   "label": "Qual equipe vencerá a final",
+   "group": "Principal"
+  },
+  {
+   "type_id": 45,
+   "label": "Resultado Correto",
+   "group": "Principal"
+  },
+  {
+   "type_id": 1,
+   "label": "Vencedor do encontro",
+   "group": "Principal"
+  },
+  {
+   "type_id": 552,
+   "label": "1º tempo - multi-gols",
+   "group": "Gols"
+  },
+  {
+   "type_id": 25,
+   "label": "Alcance de gols",
+   "group": "Gols"
+  },
+  {
+   "type_id": 59,
+   "label": "Ambas os tempos menos de …",
+   "group": "Gols"
+  },
+  {
+   "type_id": 58,
+   "label": "Ambos os tempos mais de …",
+   "group": "Gols"
+  },
+  {
+   "type_id": 19,
+   "label": "Casa - Total de Gols",
+   "group": "Gols"
+  },
+  {
+   "type_id": 549,
+   "label": "Casa multi-gols",
+   "group": "Gols"
+  },
+  {
+   "type_id": 23,
+   "label": "Casa nº exato de gols",
+   "group": "Gols"
+  },
+  {
+   "type_id": 21177,
+   "label": "Casa Número de gols",
+   "group": "Gols"
+  },
+  {
+   "type_id": 20,
+   "label": "Fora - Total de Gols",
+   "group": "Gols"
+  },
+  {
+   "type_id": 550,
+   "label": "Fora multi-gols",
+   "group": "Gols"
+  },
+  {
+   "type_id": 24,
+   "label": "Fora nº exato de gols",
+   "group": "Gols"
+  },
+  {
+   "type_id": 21176,
+   "label": "Fora Número de gols",
+   "group": "Gols"
+  },
+  {
+   "type_id": 21,
+   "label": "Gols exatos",
+   "group": "Gols"
+  },
+  {
+   "type_id": 2135,
+   "label": "Jogador Multi's (treble) (incluindo Prorrogação)",
+   "group": "Gols"
+  },
+  {
+   "type_id": 548,
+   "label": "Multi-gols",
+   "group": "Gols"
+  },
+  {
+   "type_id": 46,
+   "label": "Placar exato: Intervalo / Final",
+   "group": "Gols"
+  },
+  {
+   "type_id": 8,
+   "label": "Primeiro gol",
+   "group": "Gols"
+  },
+  {
+   "type_id": 3251,
+   "label": "Primeiro gol será marcado em qual dos tempos",
+   "group": "Gols"
+  },
+  {
+   "type_id": 17779,
+   "label": "Resultado Correto XL",
+   "group": "Gols"
+  },
+  {
+   "type_id": 52,
+   "label": "Tempo com Mais Gols",
+   "group": "Gols"
+  },
+  {
+   "type_id": 18,
+   "label": "Total de gols",
+   "group": "Gols"
+  },
+  {
+   "type_id": 9,
+   "label": "Último gol",
+   "group": "Gols"
+  },
+  {
+   "type_id": 60,
+   "label": "1º tempo - 1x2",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 78,
+   "label": "1º tempo - 1x2 e ambas equipes marcam",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 79,
+   "label": "1º tempo - 1x2 e total",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 19231,
+   "label": "1º tempo - Ambas as equipes para marcar 1+ gols",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 19232,
+   "label": "1º tempo - Ambas equipes 2+ escanteios cada uma",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 75,
+   "label": "1º tempo - ambas equipes marcam",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 155,
+   "label": "1º tempo - cartões exatos",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 156,
+   "label": "1º tempo - Casa cartões exatos",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 180,
+   "label": "1º tempo - Casa escanteios exatos",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 72,
+   "label": "1º tempo - Casa gols exatos",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 17680,
+   "label": "1º tempo - Casa para marcar",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 76,
+   "label": "1º tempo - Casa sem sofrer gols",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 69,
+   "label": "1º tempo - Casa total",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 153,
+   "label": "1º tempo - Casa total cartões",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 178,
+   "label": "1º tempo - Casa total de escanteios",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 3204,
+   "label": "1º tempo - Casa vence a zero",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 63,
+   "label": "1º tempo - chance dupla",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 542,
+   "label": "1º tempo - Chance dupla e ambas equipes marcam",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 3291,
+   "label": "1º tempo - Chance dupla e total de gols",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 602,
+   "label": "1º tempo - corrida aos …",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 64,
+   "label": "1º tempo - empate devolve aposta",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 173,
+   "label": "1º tempo - escanteios1x2",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 157,
+   "label": "1º tempo - Fora cartões exatos",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 181,
+   "label": "1º tempo - Fora escanteios exatos",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 73,
+   "label": "1º tempo - Fora gols exatos",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 17681,
+   "label": "1º tempo - Fora para marcar",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 77,
+   "label": "1º tempo - Fora sem sofrer gols",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 70,
+   "label": "1º tempo - Fora total",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 154,
+   "label": "1º tempo - Fora total cartões",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 179,
+   "label": "1º tempo - Fora total de escanteios",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 3201,
+   "label": "1º tempo - Fora vence a zero",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 71,
+   "label": "1º tempo - Golos Exatos",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 66,
+   "label": "1º tempo - handicap",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 65,
+   "label": "1º tempo - handicap 1X2",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 74,
+   "label": "1º tempo - Ímpar/Par",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 174,
+   "label": "1º tempo - primeiro escanteios",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 62,
+   "label": "1º tempo - primeiro gol",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 81,
+   "label": "1º tempo - resultado exato",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 68,
+   "label": "1º tempo - total de gols",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 175,
+   "label": "1º tempo - último escanteio",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 3253,
+   "label": "Último Gol do Primeiro Tempo",
+   "group": "1° tempo"
+  },
+  {
+   "type_id": 83,
+   "label": "2º tempo - 1x2",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 543,
+   "label": "2º tempo - 1x2 e ambas equipes marcam",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 544,
+   "label": "2º tempo - 1x2 e total",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 95,
+   "label": "2º tempo - ambas equipes marcam",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 3212,
+   "label": "2º tempo - Casa Ímpar/Par",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 17682,
+   "label": "2º tempo - Casa para marcar",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 96,
+   "label": "2º tempo - Casa sem sofrer gols",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 91,
+   "label": "2º tempo - Casa total",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 85,
+   "label": "2º tempo - chance dupla",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 545,
+   "label": "2º tempo - chance dupla e ambas equipes marcam",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 3292,
+   "label": "2º tempo - Chance dupla e total de gols",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 86,
+   "label": "2º tempo - empate devolve aposta",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 3210,
+   "label": "2º tempo - Fora Ímpar/Par",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 17683,
+   "label": "2º tempo - Fora para marcar",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 97,
+   "label": "2º tempo - Fora sem sofrer gols",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 92,
+   "label": "2º tempo - Fora total",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 93,
+   "label": "2º tempo - gols exatos",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 88,
+   "label": "2º tempo - handicap",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 87,
+   "label": "2º tempo - handicap 1X2",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 94,
+   "label": "2º tempo - ímpar/par",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 553,
+   "label": "2º tempo - multi-gols",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 84,
+   "label": "2º tempo - primeiro gol",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 98,
+   "label": "2º tempo - resultado exato",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 90,
+   "label": "2º tempo - total de gols",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 3254,
+   "label": "Último Gol do Segundo Tempo",
+   "group": "2° tempo"
+  },
+  {
+   "type_id": 163,
+   "label": "1º escanteio",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 182,
+   "label": "1º tempo - escala de escanteios",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 176,
+   "label": "1º tempo - escanteios handicap",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 183,
+   "label": "1º tempo - escanteios par/impar",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 177,
+   "label": "1º tempo - total de escanteios",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 18232,
+   "label": "Ambas equipes 4+ escanteios cada uma",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 167,
+   "label": "Casa - Total de escanteios",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 170,
+   "label": "Casa escala de escanteios",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 3286,
+   "label": "Casa Total Escanteios impar/par",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 601,
+   "label": "Corrida aos …",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 169,
+   "label": "Escala de escanteios",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 21185,
+   "label": "Escala de escanteios",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 162,
+   "label": "Escanteios 1x2",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 165,
+   "label": "Escanteios handicap",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 172,
+   "label": "Escanteios impar/par",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 168,
+   "label": "Fora - Total de escanteios",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 171,
+   "label": "Fora escala de escanteios",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 3287,
+   "label": "Fora Total Escanteios impar/par",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 166,
+   "label": "Total de escanteios",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 164,
+   "label": "Último escanteio",
+   "group": "Escanteios"
+  },
+  {
+   "type_id": 152,
+   "label": "1º tempo - total cartões",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 18233,
+   "label": "Ambas equipes 1+ cartões cada uma",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 136,
+   "label": "Cartões 1x2",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 142,
+   "label": "Cartões exatos",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 143,
+   "label": "Casa cartões exatos",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 147,
+   "label": "Casa expulsão",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 140,
+   "label": "Casa total cartões",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 3288,
+   "label": "Casa Total cartões Ímpar/Par",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 146,
+   "label": "Expulsão",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 144,
+   "label": "Fora cartões exatos",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 148,
+   "label": "Fora expulsão",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 141,
+   "label": "Fora total cartões",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 3289,
+   "label": "Fora Total cartões Ímpar/Par",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 3282,
+   "label": "Handicap cartões",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 137,
+   "label": "Primeiro cartão",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 139,
+   "label": "Total cartões",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 3279,
+   "label": "Total cartões Impar/Par",
+   "group": "Cartões"
+  },
+  {
+   "type_id": 16,
+   "label": "Handicap",
+   "group": "Mercados Asiáticos"
+  },
+  {
+   "type_id": 14,
+   "label": "Handicap Europeu 1x2",
+   "group": "Mercados Asiáticos"
+  },
+  {
+   "type_id": 12,
+   "label": "Casa devolve aposta",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 27,
+   "label": "Casa ímpar/par",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 17663,
+   "label": "Casa para marcar",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 56,
+   "label": "Casa para marcar em ambos os tempos",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 880,
+   "label": "Casa para vencer",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 48,
+   "label": "Casa para vencer ambos tempos",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 33,
+   "label": "Casa para vencer de zero",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 50,
+   "label": "Casa para vencer um dos tempos",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 53,
+   "label": "Casa parte mais produtiva",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 31,
+   "label": "Casa sem sofrer gols",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 18619,
+   "label": "Casa Total de arremessos laterais",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 15732,
+   "label": "Casa Total de faltas",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 15730,
+   "label": "Casa total de impedimentos",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 17636,
+   "label": "Casa vai virar a partida",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 13,
+   "label": "Fora devolve aposta",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 28,
+   "label": "Fora ímpar/par",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 17664,
+   "label": "Fora para marcar",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 57,
+   "label": "Fora para marcar em ambos os tempos",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 879,
+   "label": "Fora para vencer",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 49,
+   "label": "Fora para vencer ambos os tempos",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 34,
+   "label": "Fora para vencer de zero",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 51,
+   "label": "Fora para vencer um dos tempos",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 54,
+   "label": "Fora parte mais produtiva",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 32,
+   "label": "Fora sem sofrer gols",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 18620,
+   "label": "Fora Total de arremessos laterais",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 15733,
+   "label": "Fora Total de faltas",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 15731,
+   "label": "Fora total de impedimentos",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 17637,
+   "label": "Fora vai virar a partida",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 15726,
+   "label": "Total (mais/menos) Chutes a Gol Casa",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 15727,
+   "label": "Total (mais/menos) Chutes a Gol Fora",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 15728,
+   "label": "Total (mais/menos) Chutes Casa",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 15729,
+   "label": "Total (mais/menos) Chutes Fora",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 15740,
+   "label": "Total de Faltas",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 15739,
+   "label": "Total de Impedimentos",
+   "group": "Team Specials"
+  },
+  {
+   "type_id": 5028,
+   "label": "1º tempo - Cartões",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 17954,
+   "label": "1º tempo - Jogador a marcar 2+",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 17875,
+   "label": "2 - Último marcador",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 17955,
+   "label": "2º tempo - Jogador a marcar 2+",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 31710,
+   "label": "Cabeceios no alvo",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 900,
+   "label": "Casa primeiro marcador",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 31709,
+   "label": "Chutes a gol - com o pé",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 31712,
+   "label": "Chutes a gol - fora da área",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 901,
+   "label": "Fora primeiro marcador",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 17866,
+   "label": "Goal marcador 1",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 31539,
+   "label": "Impedimentos do jogador",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 15736,
+   "label": "Jogador - Assistências",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 15734,
+   "label": "Jogador - Chutes a Gol",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 31125,
+   "label": "Jogador - Receber Cartão",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 15735,
+   "label": "Jogador - Total de Chutes",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 17885,
+   "label": "Jogador a marcar em ambos os tempos",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 17752,
+   "label": "Jogador a marcar por Tempo",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 17863,
+   "label": "Jogador gol contra",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 5022,
+   "label": "Jogador marcar ou dar assistência (Incl. Substituto)",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 18608,
+   "label": "Jogador marcará de cabeça",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 18609,
+   "label": "Jogador marcará de fora da área",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 31706,
+   "label": "Jogador marcará dentro da área",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 31155,
+   "label": "Jogador ou Substituto - Assistência",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 31199,
+   "label": "Jogador ou Substituto - Cartão",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 31640,
+   "label": "Jogador ou Substituto para Marcar o Gol",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 20999,
+   "label": "Jogador para Marcar 2+ ou 3+ Gols",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 21001,
+   "label": "Jogador para Marcar Gol",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 17950,
+   "label": "Jogador para receber cartão amarelo ou total de faltas",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 21162,
+   "label": "Para marcar em qualquer momento & 1x2",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 31200,
+   "label": "Para Marcar ou Dar Assistência",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 21164,
+   "label": "Primeiro marcador & 1x2",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 17869,
+   "label": "Primeiro marcador Fora",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 17754,
+   "label": "Primeiro/Último",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 31452,
+   "label": "Total de Chutes a gol do Jogador ou Substituto",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 31451,
+   "label": "Total de Chutes do Jogador ou Substituto",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 17938,
+   "label": "Total de Defesas do Goleiro (incl. Prorrogação)",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 17872,
+   "label": "Último marcador 1",
+   "group": "Especiais de Jogadores"
+  },
+  {
+   "type_id": 15741,
+   "label": "1X2 Chutes a Gol",
+   "group": "Estatísticas"
+  },
+  {
+   "type_id": 15744,
+   "label": "1x2 Faltas",
+   "group": "Estatísticas"
+  },
+  {
+   "type_id": 15742,
+   "label": "1X2 Totais chutes",
+   "group": "Estatísticas"
+  },
+  {
+   "type_id": 15738,
+   "label": "Totais chutes",
+   "group": "Estatísticas"
+  },
+  {
+   "type_id": 15737,
+   "label": "Totais chutes a Gol",
+   "group": "Estatísticas"
+  },
+  {
+   "type_id": 18611,
+   "label": "Total de arremessos laterais",
+   "group": "Estatísticas"
+  },
+  {
+   "type_id": 55,
+   "label": "1ª/2ª tempo ambas equipes marcam",
+   "group": "Combo"
+  },
+  {
+   "type_id": 31065,
+   "label": "1x2 (partida) & 1º tempo - ambos os times marcam",
+   "group": "Combo"
+  },
+  {
+   "type_id": 31066,
+   "label": "1x2 (partida) & 2º tempo - ambos os times marcam",
+   "group": "Combo"
+  },
+  {
+   "type_id": 35,
+   "label": "1x2 e ambas equipes marcam",
+   "group": "Combo"
+  },
+  {
+   "type_id": 37,
+   "label": "1x2 e total",
+   "group": "Combo"
+  },
+  {
+   "type_id": 17711,
+   "label": "1x2 Intervalo / Chance Dupla Final do jogo",
+   "group": "Combo"
+  },
+  {
+   "type_id": 17665,
+   "label": "Ambas equipes marcam ou Total (mais/menos) …",
+   "group": "Combo"
+  },
+  {
+   "type_id": 540,
+   "label": "Chance dupla (partida) e 1º tempo ambas equipes marcam",
+   "group": "Combo"
+  },
+  {
+   "type_id": 541,
+   "label": "Chance dupla (partida) e 2ª tempo ambas equipes marcam",
+   "group": "Combo"
+  },
+  {
+   "type_id": 546,
+   "label": "Chance dupla e ambas equipes marcam",
+   "group": "Combo"
+  },
+  {
+   "type_id": 17634,
+   "label": "Chance dupla e Multigols …",
+   "group": "Combo"
+  },
+  {
+   "type_id": 547,
+   "label": "Chance dupla e total …",
+   "group": "Combo"
+  },
+  {
+   "type_id": 17712,
+   "label": "Chance Dupla Intervalo / 1x2 Final do jogo",
+   "group": "Combo"
+  },
+  {
+   "type_id": 17625,
+   "label": "Chance Dupla Intervalo / Chance Dupla Final do jogo",
+   "group": "Combo"
+  },
+  {
+   "type_id": 819,
+   "label": "Intervalo/Tempo Regulamentar e 1ª Parte Total …",
+   "group": "Combo"
+  },
+  {
+   "type_id": 820,
+   "label": "Intervalo/Tempo Regulamentar e Gols Exatos",
+   "group": "Combo"
+  },
+  {
+   "type_id": 818,
+   "label": "Intervalo/Tempo Regulamentar e Total …",
+   "group": "Combo"
+  },
+  {
+   "type_id": 184,
+   "label": "Primeiro gol e 1x2",
+   "group": "Combo"
+  },
+  {
+   "type_id": 1179,
+   "label": "Resultado 1º Tempo (1X2) ou Resultado Final (1X2)",
+   "group": "Combo"
+  },
+  {
+   "type_id": 36,
+   "label": "Total e ambas equipes marcam",
+   "group": "Combo"
+  },
+  {
+   "type_id": 17709,
+   "label": "Vencedor 1X2 & Multigols …",
+   "group": "Combo"
+  },
+  {
+   "type_id": 881,
+   "label": "Alguma equipe para vencer",
+   "group": "Extra"
+  },
+  {
+   "type_id": 17687,
+   "label": "Gol Contra",
+   "group": "Extra"
+  },
+  {
+   "type_id": 17684,
+   "label": "Haverá um pênalti na partida?",
+   "group": "Extra"
+  },
+  {
+   "type_id": 17685,
+   "label": "Marcar gol de Penalti",
+   "group": "Extra"
+  },
+  {
+   "type_id": 551,
+   "label": "Multiresultados",
+   "group": "Extra"
+  },
+  {
+   "type_id": 3276,
+   "label": "Para vencer sem sofrer gols",
+   "group": "Extra"
+  },
+  {
+   "type_id": 17686,
+   "label": "Perder um penalti",
+   "group": "Extra"
+  },
+  {
+   "type_id": 896,
+   "label": "Primeiro tipo de gol",
+   "group": "Extra"
+  },
+  {
+   "type_id": 24018,
+   "label": "Alguma das equipes marcará entre os minutos 4:00 e 8:59?",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 24121,
+   "label": "FIO cometerá falta no NAP entre os minutos 4:00 e 8:59? (Exc. mão na bola)",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 24000,
+   "label": "Haverá impedimento entre 4:00 e 13:59?",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 24158,
+   "label": "Haverá um cartão entre o 4:00º e o 13:59º minuto?",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 31497,
+   "label": "Lateral entre 5:00 e 7:59?",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 24008,
+   "label": "Mais/Menos Total de escanteios até 15:00?",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 31336,
+   "label": "O FIO cobrará um escanteio entre 4:00 e 8:59?",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 31334,
+   "label": "O próximo chute do …",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 24136,
+   "label": "Primeiro chute hoje? (Exc. chutes bloqueados)",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 31503,
+   "label": "Qual equipe fará a primeira interceptação da partida?",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 24040,
+   "label": "Qual time fará o primeiro arremesso lateral depois do minuto 5:00?",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 31499,
+   "label": "Quantas cobranças de falta entre 5:00 e 7:59?",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 31496,
+   "label": "Quantos escanteios entre 4:00 e 10:59?",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 31508,
+   "label": "Total de faltas de 5:00 a 7:59 (Exc. mão na bola)",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 24003,
+   "label": "Total de faltas entre os minutos 4:00 e 13:59? (Exc. mão na bola)",
+   "group": "Flash⚡"
+  },
+  {
+   "type_id": 26,
+   "label": "Ímpar/Par",
+   "group": "Criar Aposta"
+  },
+  {
+   "type_id": 17520,
+   "label": "O que vai acontecer no seguinte minuto? ( …",
+   "group": "1 minuto"
+  }
+ ]
+}

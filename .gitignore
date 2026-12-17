@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Perfis de navegador / sessões (podem conter cookies e estado local)
+.*-profile/
+
+# Saídas e dados regeneráveis
+out/
+saidas/
+logs/
+*.csv
+*.xlsx
+*.jsonl
+
+# Logs avulsos
+*.log
+
+# Editor / SO
+.DS_Store
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "velvetspin-scraper"
+version = "0.1.0"
+description = "Scraper de odds de futebol pre-jogo da VelvetSpin (velvetspin.fun)"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27,<1",
+]
+
+[project.scripts]
+velvetspin-scraper = "velvetspin_scraper.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["velvetspin_scraper*"]
+
+[tool.setuptools.package-data]
+velvetspin_scraper = ["data/*.json"]

@@ -1,0 +1,293 @@
+{
+ "source": "betazo44.montaraholding.com /api/odds/prematch?sport=7 + /api/catalog/market-types + /api/catalog/periods",
+ "markets": [
+  {
+   "market_id": 1,
+   "period": 0,
+   "label": "Resultado Final",
+   "market": "Resultado Final",
+   "raw": "1X2",
+   "category": "Resultado (1x2)"
+  },
+  {
+   "market_id": 1,
+   "period": 1,
+   "label": "Resultado Final — 1º Tempo",
+   "market": "Resultado Final",
+   "raw": "1X2",
+   "category": "Resultado (1x2)"
+  },
+  {
+   "market_id": 1,
+   "period": 2,
+   "label": "Resultado Final — 2º Tempo",
+   "market": "Resultado Final",
+   "raw": "1X2",
+   "category": "Resultado (1x2)"
+  },
+  {
+   "market_id": 2,
+   "period": 0,
+   "label": "Dupla Chance",
+   "market": "Dupla Chance",
+   "raw": "Double Chance",
+   "category": "Dupla Chance"
+  },
+  {
+   "market_id": 2,
+   "period": 1,
+   "label": "Dupla Chance — 1º Tempo",
+   "market": "Dupla Chance",
+   "raw": "Double Chance",
+   "category": "Dupla Chance"
+  },
+  {
+   "market_id": 2,
+   "period": 2,
+   "label": "Dupla Chance — 2º Tempo",
+   "market": "Dupla Chance",
+   "raw": "Double Chance",
+   "category": "Dupla Chance"
+  },
+  {
+   "market_id": 3,
+   "period": 0,
+   "label": "Handicap",
+   "market": "Handicap",
+   "raw": "Spread",
+   "category": "Handicap"
+  },
+  {
+   "market_id": 3,
+   "period": 1,
+   "label": "Handicap — 1º Tempo",
+   "market": "Handicap",
+   "raw": "Spread",
+   "category": "Handicap"
+  },
+  {
+   "market_id": 3,
+   "period": 2,
+   "label": "Handicap — 2º Tempo",
+   "market": "Handicap",
+   "raw": "Spread",
+   "category": "Handicap"
+  },
+  {
+   "market_id": 4,
+   "period": 0,
+   "label": "Empate Anula",
+   "market": "Empate Anula",
+   "raw": "Draw no bet",
+   "category": "Empate Anula"
+  },
+  {
+   "market_id": 4,
+   "period": 1,
+   "label": "Empate Anula — 1º Tempo",
+   "market": "Empate Anula",
+   "raw": "Draw no bet",
+   "category": "Empate Anula"
+  },
+  {
+   "market_id": 4,
+   "period": 2,
+   "label": "Empate Anula — 2º Tempo",
+   "market": "Empate Anula",
+   "raw": "Draw no bet",
+   "category": "Empate Anula"
+  },
+  {
+   "market_id": 5,
+   "period": -100,
+   "label": "Vencedor — Para se Classificar",
+   "market": "Vencedor",
+   "raw": "Moneyline",
+   "category": "Para se Classificar"
+  },
+  {
+   "market_id": 6,
+   "period": 0,
+   "label": "Handicap Europeu",
+   "market": "Handicap Europeu",
+   "raw": "Euro Handicap",
+   "category": "Handicap Europeu"
+  },
+  {
+   "market_id": 6,
+   "period": 1,
+   "label": "Handicap Europeu — 1º Tempo",
+   "market": "Handicap Europeu",
+   "raw": "Euro Handicap",
+   "category": "Handicap Europeu"
+  },
+  {
+   "market_id": 7,
+   "period": 0,
+   "label": "Total de Gols",
+   "market": "Total de Gols",
+   "raw": "Total",
+   "category": "Total de Gols"
+  },
+  {
+   "market_id": 7,
+   "period": 1,
+   "label": "Total de Gols — 1º Tempo",
+   "market": "Total de Gols",
+   "raw": "Total",
+   "category": "Total de Gols"
+  },
+  {
+   "market_id": 7,
+   "period": 2,
+   "label": "Total de Gols — 2º Tempo",
+   "market": "Total de Gols",
+   "raw": "Total",
+   "category": "Total de Gols"
+  },
+  {
+   "market_id": 8,
+   "period": 0,
+   "label": "Total para o time mandante",
+   "market": "Total para o time mandante",
+   "raw": "Total for Team1",
+   "category": "Total de Gols — Mandante"
+  },
+  {
+   "market_id": 8,
+   "period": 1,
+   "label": "Total para o time mandante — 1º Tempo",
+   "market": "Total para o time mandante",
+   "raw": "Total for Team1",
+   "category": "Total de Gols — Mandante"
+  },
+  {
+   "market_id": 8,
+   "period": 2,
+   "label": "Total para o time mandante — 2º Tempo",
+   "market": "Total para o time mandante",
+   "raw": "Total for Team1",
+   "category": "Total de Gols — Mandante"
+  },
+  {
+   "market_id": 9,
+   "period": 0,
+   "label": "Total para o time visitante",
+   "market": "Total para o time visitante",
+   "raw": "Total for Team2",
+   "category": "Total de Gols — Visitante"
+  },
+  {
+   "market_id": 9,
+   "period": 1,
+   "label": "Total para o time visitante — 1º Tempo",
+   "market": "Total para o time visitante",
+   "raw": "Total for Team2",
+   "category": "Total de Gols — Visitante"
+  },
+  {
+   "market_id": 9,
+   "period": 2,
+   "label": "Total para o time visitante — 2º Tempo",
+   "market": "Total para o time visitante",
+   "raw": "Total for Team2",
+   "category": "Total de Gols — Visitante"
+  },
+  {
+   "market_id": 10,
+   "period": 0,
+   "label": "Par ou Ímpar",
+   "market": "Par ou Ímpar",
+   "raw": "Odd/Even",
+   "category": "Par ou Ímpar"
+  },
+  {
+   "market_id": 10,
+   "period": 1,
+   "label": "Par ou Ímpar — 1º Tempo",
+   "market": "Par ou Ímpar",
+   "raw": "Odd/Even",
+   "category": "Par ou Ímpar"
+  },
+  {
+   "market_id": 10,
+   "period": 2,
+   "label": "Par ou Ímpar — 2º Tempo",
+   "market": "Par ou Ímpar",
+   "raw": "Odd/Even",
+   "category": "Par ou Ímpar"
+  },
+  {
+   "market_id": 11,
+   "period": 0,
+   "label": "Ambas Marcam",
+   "market": "Ambas Marcam",
+   "raw": "Both to score",
+   "category": "Ambas Marcam"
+  },
+  {
+   "market_id": 11,
+   "period": 1,
+   "label": "Ambas Marcam — 1º Tempo",
+   "market": "Ambas Marcam",
+   "raw": "Both to score",
+   "category": "Ambas Marcam"
+  },
+  {
+   "market_id": 11,
+   "period": 2,
+   "label": "Ambas Marcam — 2º Tempo",
+   "market": "Ambas Marcam",
+   "raw": "Both to score",
+   "category": "Ambas Marcam"
+  },
+  {
+   "market_id": 30,
+   "period": 0,
+   "label": "Placar Exato",
+   "market": "Placar Exato",
+   "raw": "Correct Score",
+   "category": "Placar Exato"
+  },
+  {
+   "market_id": 30,
+   "period": 1,
+   "label": "Placar Exato — 1º Tempo",
+   "market": "Placar Exato",
+   "raw": "Correct Score",
+   "category": "Placar Exato"
+  },
+  {
+   "market_id": 30,
+   "period": 2,
+   "label": "Placar Exato — 2º Tempo",
+   "market": "Placar Exato",
+   "raw": "Correct Score",
+   "category": "Placar Exato"
+  },
+  {
+   "market_id": 314,
+   "period": 0,
+   "label": "3 alternativas - Total",
+   "market": "3 alternativas - Total",
+   "raw": "3Way Total",
+   "category": "3Way Total"
+  },
+  {
+   "market_id": 383,
+   "period": 0,
+   "label": "Anytime para marcar",
+   "market": "Anytime para marcar",
+   "raw": "Player to Score",
+   "category": "Jogadores (Anytime para marcar)"
+  },
+  {
+   "market_id": 302,
+   "period": 0,
+   "label": "Cartões - Total",
+   "market": "Cartões - Total",
+   "raw": "Cards. Total",
+   "category": "Cartões — Total"
+  }
+ ]
+}
